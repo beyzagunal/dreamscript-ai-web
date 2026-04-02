@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DreamScript AI — Understand Your Dreams with AI</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,400&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="logo" href="#">DreamScript AI</a>
+        <nav class="nav" aria-label="Primary">
+          <a href="#problem">Problem</a>
+          <a href="#solution">Solution</a>
+          <a href="#features">Features</a>
+          <a href="#demo">Demo</a>
+          <a href="#pricing">Pricing</a>
+        </nav>
+        <a class="btn btn-sm btn-primary header-cta" href="#pricing">Get started</a>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-backdrop" aria-hidden="true">
+          <div class="hero-mesh"></div>
+          <div class="hero-orb hero-orb--1"></div>
+          <div class="hero-orb hero-orb--2"></div>
+          <div class="hero-orb hero-orb--3"></div>
+          <svg
+            class="hero-svg hero-svg--moon"
+            width="200"
+            height="200"
+            viewBox="0 0 200 200"
+            fill="none"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <path
+              d="M140 28c-48 0-87 39-87 87s39 87 87 87c8 0 16-1 24-3-40-12-69-49-69-93 0-44 29-81 69-93-8-2-16-3-24-3Z"
+              fill="currentColor"
+            />
+          </svg>
+          <svg
+            class="hero-svg hero-svg--stars"
+            width="320"
+            height="240"
+            viewBox="0 0 320 240"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <circle cx="24" cy="32" r="1.5" fill="currentColor" opacity="0.55" />
+            <circle cx="72" cy="18" r="1" fill="currentColor" opacity="0.4" />
+            <circle cx="118" cy="44" r="1.2" fill="currentColor" opacity="0.5" />
+            <circle cx="200" cy="28" r="1.5" fill="currentColor" opacity="0.45" />
+            <circle cx="268" cy="52" r="1" fill="currentColor" opacity="0.35" />
+            <circle cx="48" cy="120" r="1" fill="currentColor" opacity="0.4" />
+            <circle cx="156" cy="96" r="1.3" fill="currentColor" opacity="0.5" />
+            <circle cx="292" cy="88" r="1.2" fill="currentColor" opacity="0.45" />
+            <circle cx="88" cy="188" r="1.5" fill="currentColor" opacity="0.4" />
+            <circle cx="240" cy="176" r="1" fill="currentColor" opacity="0.35" />
+            <circle cx="300" cy="200" r="1.1" fill="currentColor" opacity="0.45" />
+          </svg>
+          <svg
+            class="hero-svg hero-svg--network"
+            width="280"
+            height="200"
+            viewBox="0 0 280 200"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <g stroke="currentColor" stroke-width="1.2" opacity="0.35">
+              <line x1="40" y1="140" x2="100" y2="80" />
+              <line x1="100" y1="80" x2="180" y2="120" />
+              <line x1="100" y1="80" x2="120" y2="40" />
+              <line x1="180" y1="120" x2="240" y2="60" />
+              <line x1="180" y1="120" x2="200" y2="170" />
+              <line x1="40" y1="140" x2="120" y2="40" />
+            </g>
+            <circle cx="40" cy="140" r="5" fill="currentColor" opacity="0.25" />
+            <circle cx="100" cy="80" r="6" fill="currentColor" opacity="0.35" />
+            <circle cx="120" cy="40" r="4" fill="currentColor" opacity="0.28" />
+            <circle cx="180" cy="120" r="6" fill="currentColor" opacity="0.35" />
+            <circle cx="240" cy="60" r="4" fill="currentColor" opacity="0.28" />
+            <circle cx="200" cy="170" r="4" fill="currentColor" opacity="0.25" />
+          </svg>
+        </div>
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <p class="eyebrow">AI-Powered Dream Analysis</p>
+            <h1 id="hero-title">Understand Your Dreams with AI</h1>
+            <p class="hero-subtitle">
+              Record your dreams and get meaningful insights powered by artificial intelligence.
+            </p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="#pricing">Get Started</a>
+              <a class="btn btn-ghost" href="#solution">See how it works</a>
+            </div>
+          </div>
+          <div class="hero-visual" aria-hidden="true">
+            <div class="hero-card">
+              <span class="hero-card-label">Dream Analysis Preview</span>
+              <p class="hero-card-text">
+                You were running in a forest — this may reflect stress or a desire for freedom.
+              </p>
+              <div class="hero-card-meta">
+                <span>Emotion: Anxiety</span>
+                <span>Theme: Escape</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="problem" class="section section-alt">
+        <div class="container narrow">
+          <h2 class="section-title">The Problem</h2>
+          <p class="section-lead">
+            Many people forget their dreams and struggle to understand their meaning.
+          </p>
+          <ul class="problem-list">
+            <li>
+              <strong>Dreams are quickly forgotten</strong>
+              <span>Most people forget their dreams within minutes after waking up.</span>
+            </li>
+            <li>
+              <strong>No easy way to record dreams</strong>
+              <span>There is no simple and fast way to capture dreams immediately.</span>
+            </li>
+            <li>
+              <strong>Lack of understanding</strong>
+              <span>People do not understand what their dreams mean or how they relate to their emotions.</span>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="solution" class="section">
+        <div class="container">
+          <div class="solution-grid">
+            <div>
+              <h2 class="section-title">The Solution</h2>
+              <p class="section-lead align-left">
+                DreamScript AI helps you capture, store, and understand your dreams instantly.
+              </p>
+            </div>
+            <div class="solution-steps">
+              <article class="step">
+                <span class="step-num">1</span>
+                <h3>Record your dream instantly</h3>
+                <p>Use voice or text to quickly record your dream right after waking up.</p>
+              </article>
+              <article class="step">
+                <span class="step-num">2</span>
+                <h3>AI analyzes your dream</h3>
+                <p>Our AI identifies patterns, emotions, and possible meanings in your dreams.</p>
+              </article>
+              <article class="step">
+                <span class="step-num">3</span>
+                <h3>Track your inner patterns</h3>
+                <p>See recurring themes, emotions, and insights over time to better understand yourself.</p>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="features" class="section section-alt">
+        <div class="container">
+          <h2 class="section-title centered">Features</h2>
+          <p class="section-lead centered">
+            Everything you need to record and understand your dreams.
+          </p>
+          <div class="features-grid">
+            <article class="feature-card">
+              <div class="feature-icon" aria-hidden="true">✦</div>
+              <h3>Voice dream recording</h3>
+              <p>Record your dreams instantly using voice right after waking up.</p>
+            </article>
+            <article class="feature-card">
+              <div class="feature-icon" aria-hidden="true">◇</div>
+              <h3>AI dream analysis</h3>
+              <p>AI analyzes your dreams and finds emotions, patterns, and meanings.</p>
+            </article>
+            <article class="feature-card">
+              <div class="feature-icon" aria-hidden="true">◎</div>
+              <h3>Dream history tracking</h3>
+              <p>Store all your dreams and track recurring themes over time.</p>
+            </article>
+            <article class="feature-card">
+              <div class="feature-icon" aria-hidden="true">⬡</div>
+              <h3>Personal insights</h3>
+              <p>Get simple insights about your thoughts, emotions, and mental patterns.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="demo" class="section demo-section" aria-labelledby="demo-title">
+        <div class="container demo-container">
+          <h2 id="demo-title" class="section-title centered">Demo</h2>
+          <p class="section-lead centered">
+            Type a dream description and preview how DreamScript AI summarizes it.
+          </p>
+          <div class="demo-panel">
+            <label class="demo-label" for="dream-input">Dream description</label>
+            <textarea
+              id="dream-input"
+              class="demo-textarea"
+              rows="6"
+              placeholder="Example: I was flying over the ocean at sunset, but I couldn’t see the shore…"
+            ></textarea>
+            <button type="button" class="btn btn-primary demo-analyze-btn" id="demo-analyze">
+              Analyze Dream
+            </button>
+            <div
+              class="demo-result"
+              id="demo-result"
+              role="region"
+              aria-live="polite"
+              aria-label="Analysis result"
+              hidden
+            >
+              <div class="demo-result-card">
+                <p id="demo-result-error" class="demo-result-error" hidden>
+                  Please enter a dream first.
+                </p>
+                <div id="demo-result-success" class="demo-result-success" hidden>
+                  <h3 class="demo-analysis-title" id="demo-analysis-heading">
+                    Dream Analysis Result
+                  </h3>
+                  <div class="demo-result-block">
+                    <h4 class="demo-result-label">Summary</h4>
+                    <p class="demo-result-text" id="demo-summary"></p>
+                  </div>
+                  <div class="demo-result-block">
+                    <h4 class="demo-result-label">Emotion detected</h4>
+                    <p class="demo-result-text" id="demo-emotion"></p>
+                  </div>
+                  <div class="demo-result-block">
+                    <h4 class="demo-result-label">Possible meaning</h4>
+                    <p class="demo-result-text" id="demo-meaning"></p>
+                  </div>
+                  <div class="demo-result-block demo-result-block--suggestion">
+                    <h4 class="demo-result-label">Suggestion</h4>
+                    <p class="demo-result-text" id="demo-suggestion"></p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="pricing" class="section">
+        <div class="container">
+          <h2 class="section-title centered">Pricing</h2>
+          <p class="section-lead centered">
+            Start free and upgrade when you want deeper insights and more storage.
+          </p>
+          <div class="pricing-grid">
+            <article class="price-card">
+              <h3 class="price-name">Free</h3>
+              <p class="price-amount">
+                <span class="price-currency">$</span>0<span class="price-period">/month</span>
+              </p>
+              <p class="price-desc">Basic access to record your dreams</p>
+              <ul class="price-features">
+                <li>Voice or text dream recording</li>
+                <li>Limited dream history</li>
+                <li>Basic AI analysis</li>
+              </ul>
+              <a class="btn btn-secondary btn-block" href="#">Start for free</a>
+            </article>
+            <article class="price-card price-card-featured">
+              <span class="price-badge">Popular</span>
+              <h3 class="price-name">Premium</h3>
+              <p class="price-amount">
+                <span class="price-currency">$</span>4.99<span class="price-period">/month</span>
+              </p>
+              <p class="price-desc">Unlock deeper insights and unlimited storage</p>
+              <ul class="price-features">
+                <li>Unlimited dream storage</li>
+                <li>Advanced AI dream analysis</li>
+                <li>Personalized insights</li>
+                <li>Pattern tracking over time</li>
+              </ul>
+              <a class="btn btn-primary btn-block" href="#">Upgrade now</a>
+            </article>
+            <article class="price-card">
+              <h3 class="price-name">Pro</h3>
+              <p class="price-amount">
+                <span class="price-currency">$</span>9.99<span class="price-period">/month</span>
+              </p>
+              <p class="price-desc">For users who want full experience</p>
+              <ul class="price-features">
+                <li>Everything in Premium</li>
+                <li>Voice-to-text transcription</li>
+                <li>Detailed psychological insights</li>
+                <li>Priority features</li>
+              </ul>
+              <a class="btn btn-secondary btn-block" href="#">Go Pro</a>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div>
+          <a class="logo footer-logo" href="#">DreamScript AI</a>
+          <p class="footer-tagline">Ideas to scripts—clear, calm, and on brand.</p>
+        </div>
+        <div class="footer-links">
+          <div>
+            <span class="footer-heading">Product</span>
+            <a href="#features">Features</a>
+            <a href="#demo">Demo</a>
+            <a href="#pricing">Pricing</a>
+          </div>
+          <div>
+            <span class="footer-heading">Company</span>
+            <a href="#">About</a>
+            <a href="#">Careers</a>
+          </div>
+          <div>
+            <span class="footer-heading">Legal</span>
+            <a href="#">Privacy</a>
+            <a href="#">Terms</a>
+          </div>
+        </div>
+      </div>
+      <div class="container footer-bottom">
+        <p>© 2026 DreamScript AI. All rights reserved.</p>
+      </div>
+    </footer>
+    <script>
+      (function () {
+        var btn = document.getElementById("demo-analyze");
+        var input = document.getElementById("dream-input");
+        var result = document.getElementById("demo-result");
+        var errEl = document.getElementById("demo-result-error");
+        var successEl = document.getElementById("demo-result-success");
+        var elSummary = document.getElementById("demo-summary");
+        var elEmotion = document.getElementById("demo-emotion");
+        var elMeaning = document.getElementById("demo-meaning");
+        var elSuggestion = document.getElementById("demo-suggestion");
+
+        if (
+          !btn ||
+          !input ||
+          !result ||
+          !errEl ||
+          !successEl ||
+          !elSummary ||
+          !elEmotion ||
+          !elMeaning ||
+          !elSuggestion
+        ) {
+          return;
+        }
+
+        var analysisSample = {
+          summary: "This dream may reflect your current emotions and inner thoughts.",
+          emotion: "Anxiety / Curiosity / Freedom",
+          meaning:
+            "The dream may be related to stress, uncertainty, or a desire for change.",
+          suggestion:
+            "Try writing down your thoughts before sleep and track recurring dream themes.",
+        };
+
+        function showResult() {
+          result.hidden = false;
+        }
+
+        function scrollToResult() {
+          if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+            result.scrollIntoView({ behavior: "smooth", block: "nearest" });
+          }
+        }
+
+        btn.addEventListener("click", function () {
+          var text = (input.value || "").trim();
+
+          if (!text) {
+            errEl.hidden = false;
+            successEl.hidden = true;
+            showResult();
+            scrollToResult();
+            input.focus();
+            return;
+          }
+
+          errEl.hidden = true;
+          successEl.hidden = true;
+          btn.disabled = true;
+          btn.setAttribute("aria-busy", "true");
+          btn.classList.add("demo-analyze-btn--loading");
+
+          var delayMs = window.matchMedia("(prefers-reduced-motion: reduce)").matches
+            ? 0
+            : 500;
+
+          window.setTimeout(function () {
+            elSummary.textContent = analysisSample.summary;
+            elEmotion.textContent = analysisSample.emotion;
+            elMeaning.textContent = analysisSample.meaning;
+            elSuggestion.textContent = analysisSample.suggestion;
+            successEl.hidden = false;
+            errEl.hidden = true;
+            showResult();
+            btn.disabled = false;
+            btn.removeAttribute("aria-busy");
+            btn.classList.remove("demo-analyze-btn--loading");
+            scrollToResult();
+          }, delayMs);
+        });
+      })();
+    </script>
+  </body>
+</html>
