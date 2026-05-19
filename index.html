@@ -3,113 +3,80 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>DreamScript AI — Understand Your Dreams with AI</title>
+    <title>DreamScript AI | Dream Intelligence Demo</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,400&display=swap"
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700;9..40,800&family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="styles.css?v=4" />
   </head>
   <body>
     <header class="site-header">
       <div class="container header-inner">
-        <a class="logo" href="#">DreamScript AI</a>
-        <nav class="nav" aria-label="Primary">
+        <a class="logo" href="#top" aria-label="DreamScript AI home">
+          <span class="logo-mark" aria-hidden="true"></span>
+          DreamScript AI
+        </a>
+        <nav class="nav" aria-label="Primary navigation">
           <a href="#problem">Problem</a>
           <a href="#solution">Solution</a>
           <a href="#features">Features</a>
-          <a href="#demo">Demo</a>
+          <a href="#live-demo">Live Demo</a>
           <a href="#pricing">Pricing</a>
         </nav>
-        <a class="btn btn-sm btn-primary header-cta" href="#pricing">Get started</a>
+        <a class="btn btn-sm btn-primary header-cta" href="#live-demo">Open demo</a>
       </div>
     </header>
 
-    <main>
+    <main id="top">
       <section class="hero" aria-labelledby="hero-title">
-        <div class="hero-backdrop" aria-hidden="true">
-          <div class="hero-mesh"></div>
-          <div class="hero-orb hero-orb--1"></div>
-          <div class="hero-orb hero-orb--2"></div>
-          <div class="hero-orb hero-orb--3"></div>
-          <svg
-            class="hero-svg hero-svg--moon"
-            width="200"
-            height="200"
-            viewBox="0 0 200 200"
-            fill="none"
-            xmlns="http://www.w3.org/2000/svg"
-          >
-            <path
-              d="M140 28c-48 0-87 39-87 87s39 87 87 87c8 0 16-1 24-3-40-12-69-49-69-93 0-44 29-81 69-93-8-2-16-3-24-3Z"
-              fill="currentColor"
-            />
-          </svg>
-          <svg
-            class="hero-svg hero-svg--stars"
-            width="320"
-            height="240"
-            viewBox="0 0 320 240"
-            xmlns="http://www.w3.org/2000/svg"
-          >
-            <circle cx="24" cy="32" r="1.5" fill="currentColor" opacity="0.55" />
-            <circle cx="72" cy="18" r="1" fill="currentColor" opacity="0.4" />
-            <circle cx="118" cy="44" r="1.2" fill="currentColor" opacity="0.5" />
-            <circle cx="200" cy="28" r="1.5" fill="currentColor" opacity="0.45" />
-            <circle cx="268" cy="52" r="1" fill="currentColor" opacity="0.35" />
-            <circle cx="48" cy="120" r="1" fill="currentColor" opacity="0.4" />
-            <circle cx="156" cy="96" r="1.3" fill="currentColor" opacity="0.5" />
-            <circle cx="292" cy="88" r="1.2" fill="currentColor" opacity="0.45" />
-            <circle cx="88" cy="188" r="1.5" fill="currentColor" opacity="0.4" />
-            <circle cx="240" cy="176" r="1" fill="currentColor" opacity="0.35" />
-            <circle cx="300" cy="200" r="1.1" fill="currentColor" opacity="0.45" />
-          </svg>
-          <svg
-            class="hero-svg hero-svg--network"
-            width="280"
-            height="200"
-            viewBox="0 0 280 200"
-            xmlns="http://www.w3.org/2000/svg"
-          >
-            <g stroke="currentColor" stroke-width="1.2" opacity="0.35">
-              <line x1="40" y1="140" x2="100" y2="80" />
-              <line x1="100" y1="80" x2="180" y2="120" />
-              <line x1="100" y1="80" x2="120" y2="40" />
-              <line x1="180" y1="120" x2="240" y2="60" />
-              <line x1="180" y1="120" x2="200" y2="170" />
-              <line x1="40" y1="140" x2="120" y2="40" />
-            </g>
-            <circle cx="40" cy="140" r="5" fill="currentColor" opacity="0.25" />
-            <circle cx="100" cy="80" r="6" fill="currentColor" opacity="0.35" />
-            <circle cx="120" cy="40" r="4" fill="currentColor" opacity="0.28" />
-            <circle cx="180" cy="120" r="6" fill="currentColor" opacity="0.35" />
-            <circle cx="240" cy="60" r="4" fill="currentColor" opacity="0.28" />
-            <circle cx="200" cy="170" r="4" fill="currentColor" opacity="0.25" />
-          </svg>
-        </div>
+        <div class="hero-ambient" aria-hidden="true"></div>
         <div class="container hero-grid">
           <div class="hero-copy">
-            <p class="eyebrow">AI-Powered Dream Analysis</p>
-            <h1 id="hero-title">Understand Your Dreams with AI</h1>
+            <p class="eyebrow">Structured dream intelligence</p>
+            <h1 id="hero-title">Capture the dream before the morning erases it.</h1>
             <p class="hero-subtitle">
-              Record your dreams and get meaningful insights powered by artificial intelligence.
+              DreamScript AI turns a half-awake memory into a structured signal: emotion,
+              color, body state, symbols, recurrence, and long-term subconscious drift.
             </p>
             <div class="hero-actions">
-              <a class="btn btn-primary" href="#pricing">Get Started</a>
-              <a class="btn btn-ghost" href="#solution">See how it works</a>
+              <a class="btn btn-primary" href="#live-demo">Try the live demo</a>
+              <a class="btn btn-ghost" href="#features">Why it is different</a>
+            </div>
+            <div class="hero-proof" aria-label="Product metrics">
+              <span><strong>90 sec</strong> wake capture</span>
+              <span><strong>12 weeks</strong> dummy history</span>
+              <span><strong>1 graph</strong> AI chat cannot build alone</span>
             </div>
           </div>
-          <div class="hero-visual" aria-hidden="true">
-            <div class="hero-card">
-              <span class="hero-card-label">Dream Analysis Preview</span>
-              <p class="hero-card-text">
-                You were running in a forest — this may reflect stress or a desire for freedom.
-              </p>
-              <div class="hero-card-meta">
-                <span>Emotion: Anxiety</span>
-                <span>Theme: Escape</span>
+
+          <div class="hero-product" aria-label="DreamScript AI product preview">
+            <div class="phone-shell">
+              <div class="phone-status">
+                <span>07:14</span>
+                <span>Latest awakening</span>
+              </div>
+              <div class="wake-card">
+                <span class="wake-dot"></span>
+                <div>
+                  <p class="wake-label">Waiting for capture</p>
+                  <h2>Record only what is still alive.</h2>
+                </div>
+              </div>
+              <div class="mood-row">
+                <button type="button">Uneasy</button>
+                <button type="button">Curious</button>
+                <button type="button">Tender</button>
+              </div>
+              <div class="dream-note">
+                <span>Unforgettable moment</span>
+                <p>One vivid sentence is enough to preserve the emotional trace.</p>
+              </div>
+              <div class="insight-strip">
+                <span>Private pattern graph</span>
+                <strong>Not a chat. A memory system.</strong>
               </div>
             </div>
           </div>
@@ -118,22 +85,24 @@
 
       <section id="problem" class="section section-alt">
         <div class="container narrow">
-          <h2 class="section-title">The Problem</h2>
+          <h2 class="section-title">The problem</h2>
           <p class="section-lead">
-            Many people forget their dreams and struggle to understand their meaning.
+            Dreams decay fast. A normal AI conversation can analyze what you remember, but it
+            cannot reliably preserve weak morning signals, compare them against months of
+            structured data, or show whether your inner patterns are actually changing.
           </p>
           <ul class="problem-list">
             <li>
-              <strong>Dreams are quickly forgotten</strong>
-              <span>Most people forget their dreams within minutes after waking up.</span>
+              <strong>Morning memory is fragile</strong>
+              <span>Most people need a very short, low-friction capture flow right after waking.</span>
             </li>
             <li>
-              <strong>No easy way to record dreams</strong>
-              <span>There is no simple and fast way to capture dreams immediately.</span>
+              <strong>Meaning depends on context</strong>
+              <span>Color, body sensation, wake delay, and recurring symbols change interpretation.</span>
             </li>
             <li>
-              <strong>Lack of understanding</strong>
-              <span>People do not understand what their dreams mean or how they relate to their emotions.</span>
+              <strong>Long-term signals are invisible in chat</strong>
+              <span>The value is in structured trends, not in one impressive paragraph.</span>
             </li>
           </ul>
         </div>
@@ -143,26 +112,27 @@
         <div class="container">
           <div class="solution-grid">
             <div>
-              <h2 class="section-title">The Solution</h2>
+              <h2 class="section-title">The solution</h2>
               <p class="section-lead align-left">
-                DreamScript AI helps you capture, store, and understand your dreams instantly.
+                DreamScript AI combines a latest-awakening recorder, a personal symbol graph,
+                safety-aware insights, creative workshops, and optional expert handoff.
               </p>
             </div>
             <div class="solution-steps">
               <article class="step">
                 <span class="step-num">1</span>
-                <h3>Record your dream instantly</h3>
-                <p>Use voice or text to quickly record your dream right after waking up.</p>
+                <h3>Capture the latest awakening</h3>
+                <p>Only the fresh dream is requested. The rest of the product uses existing history.</p>
               </article>
               <article class="step">
                 <span class="step-num">2</span>
-                <h3>AI analyzes your dream</h3>
-                <p>Our AI identifies patterns, emotions, and possible meanings in your dreams.</p>
+                <h3>Explain each selection</h3>
+                <p>Every emotion, color, and body state includes a clear meaning before the user saves.</p>
               </article>
               <article class="step">
                 <span class="step-num">3</span>
-                <h3>Track your inner patterns</h3>
-                <p>See recurring themes, emotions, and insights over time to better understand yourself.</p>
+                <h3>Build a continuity fingerprint</h3>
+                <p>Recurring symbols are linked to time, mood, sleep context, and workshop outcomes.</p>
               </article>
             </div>
           </div>
@@ -171,87 +141,408 @@
 
       <section id="features" class="section section-alt">
         <div class="container">
-          <h2 class="section-title centered">Features</h2>
+          <h2 class="section-title centered">What makes it more than AI chat</h2>
           <p class="section-lead centered">
-            Everything you need to record and understand your dreams.
+            The system remembers structured signals, measures change, and turns dream work into a
+            personal longitudinal dataset.
           </p>
           <div class="features-grid">
             <article class="feature-card">
-              <div class="feature-icon" aria-hidden="true">✦</div>
-              <h3>Voice dream recording</h3>
-              <p>Record your dreams instantly using voice right after waking up.</p>
+              <div class="feature-icon">01</div>
+              <h3>Latest-awakening mode</h3>
+              <p>A focused morning screen that asks for the minimum viable memory.</p>
             </article>
             <article class="feature-card">
-              <div class="feature-icon" aria-hidden="true">◇</div>
-              <h3>AI dream analysis</h3>
-              <p>AI analyzes your dreams and finds emotions, patterns, and meanings.</p>
+              <div class="feature-icon">02</div>
+              <h3>Selection explanations</h3>
+              <p>Users see what each color, mood, and body cue means before choosing it.</p>
+            </article>
+            <article class="feature-card featured-feature">
+              <div class="feature-icon">03</div>
+              <h3>Continuity Fingerprint</h3>
+              <p>Maps recurring symbols against sleep timing, emotion drift, and intervention results.</p>
             </article>
             <article class="feature-card">
-              <div class="feature-icon" aria-hidden="true">◎</div>
-              <h3>Dream history tracking</h3>
-              <p>Store all your dreams and track recurring themes over time.</p>
-            </article>
-            <article class="feature-card">
-              <div class="feature-icon" aria-hidden="true">⬡</div>
-              <h3>Personal insights</h3>
-              <p>Get simple insights about your thoughts, emotions, and mental patterns.</p>
+              <div class="feature-icon">04</div>
+              <h3>Human handoff</h3>
+              <p>Share a controlled summary anonymously or with identity when expert help is needed.</p>
             </article>
           </div>
         </div>
       </section>
 
-      <section id="demo" class="section demo-section" aria-labelledby="demo-title">
-        <div class="container demo-container">
-          <h2 id="demo-title" class="section-title centered">Demo</h2>
-          <p class="section-lead centered">
-            Type a dream description and preview how DreamScript AI summarizes it.
-          </p>
-          <div class="demo-panel">
-            <label class="demo-label" for="dream-input">Dream description</label>
-            <textarea
-              id="dream-input"
-              class="demo-textarea"
-              rows="6"
-              placeholder="Example: I was flying over the ocean at sunset, but I couldn’t see the shore…"
-            ></textarea>
-            <button type="button" class="btn btn-primary demo-analyze-btn" id="demo-analyze">
-              Analyze Dream
-            </button>
-            <div
-              class="demo-result"
-              id="demo-result"
-              role="region"
-              aria-live="polite"
-              aria-label="Analysis result"
-              hidden
-            >
-              <div class="demo-result-card">
-                <p id="demo-result-error" class="demo-result-error" hidden>
-                  Please enter a dream first.
-                </p>
-                <div id="demo-result-success" class="demo-result-success" hidden>
-                  <h3 class="demo-analysis-title" id="demo-analysis-heading">
-                    Dream Analysis Result
-                  </h3>
-                  <div class="demo-result-block">
-                    <h4 class="demo-result-label">Summary</h4>
-                    <p class="demo-result-text" id="demo-summary"></p>
-                  </div>
-                  <div class="demo-result-block">
-                    <h4 class="demo-result-label">Emotion detected</h4>
-                    <p class="demo-result-text" id="demo-emotion"></p>
-                  </div>
-                  <div class="demo-result-block">
-                    <h4 class="demo-result-label">Possible meaning</h4>
-                    <p class="demo-result-text" id="demo-meaning"></p>
-                  </div>
-                  <div class="demo-result-block demo-result-block--suggestion">
-                    <h4 class="demo-result-label">Suggestion</h4>
-                    <p class="demo-result-text" id="demo-suggestion"></p>
-                  </div>
+      <section id="live-demo" class="section demo-page" aria-labelledby="demo-title">
+        <div class="container">
+          <div class="section-kicker">Working product demo</div>
+          <div class="demo-heading">
+            <div>
+              <h2 id="demo-title" class="section-title">Latest Awakening Console</h2>
+              <p class="section-lead align-left">
+                The historical dataset is already loaded. The product is waiting only for the
+                user's most recent awakening.
+              </p>
+            </div>
+            <div class="demo-trust">
+              <strong>Clinical boundary</strong>
+              <span>This is not a medical diagnosis. It flags patterns, risk signals, and self-reflection paths.</span>
+            </div>
+          </div>
+
+          <div class="demo-shell">
+            <aside class="sidebar-panel" aria-label="Dummy user profile">
+              <div class="profile-card">
+                <span class="avatar">M</span>
+                <div>
+                  <strong>Maya R.</strong>
+                  <span>84 dream records loaded</span>
                 </div>
               </div>
-            </div>
+              <div class="side-stat">
+                <span>Current streak</span>
+                <strong>18 mornings</strong>
+              </div>
+              <div class="side-stat">
+                <span>Most repeated symbol</span>
+                <strong>Locked doors</strong>
+              </div>
+              <div class="side-stat">
+                <span>Drift index</span>
+                <strong id="side-drift">+14% toward agency</strong>
+              </div>
+              <button class="btn btn-secondary btn-block" type="button" id="sample-fill">Load sample awakening</button>
+            </aside>
+
+            <section class="capture-panel" aria-labelledby="capture-title">
+              <div class="panel-head">
+                <div>
+                  <span class="panel-label">Fresh capture</span>
+                  <h3 id="capture-title">Record the last awakening</h3>
+                  <p class="panel-subtitle">No old dream entry needed. Just what is still vivid now.</p>
+                </div>
+                <span class="timer-pill" id="dream-timer">01:30</span>
+              </div>
+
+              <label class="field-group">
+                <span class="field-label">The moment I must not forget</span>
+                <textarea
+                  id="dream-moment"
+                  class="demo-textarea"
+                  rows="4"
+                  placeholder="Example: I opened a blue door and heard my childhood kitchen behind it."
+                ></textarea>
+              </label>
+
+              <label class="field-group">
+                <span class="field-label">If there is one more detail</span>
+                <textarea
+                  id="dream-extra"
+                  class="demo-textarea compact"
+                  rows="3"
+                  placeholder="Example: I woke up calm, but my chest felt tight."
+                ></textarea>
+              </label>
+
+              <div class="field-group">
+                <span class="field-label">Dominant feeling</span>
+                <div class="choice-grid" role="group" aria-label="Dominant feeling">
+                  <button class="choice active" type="button" data-type="mood" data-value="Uneasy">Uneasy</button>
+                  <button class="choice" type="button" data-type="mood" data-value="Curious">Curious</button>
+                  <button class="choice" type="button" data-type="mood" data-value="Tender">Tender</button>
+                  <button class="choice" type="button" data-type="mood" data-value="Powerless">Powerless</button>
+                </div>
+                <p class="meaning-card" id="mood-help"></p>
+              </div>
+
+              <div class="field-split">
+                <label>
+                  <span class="field-label">Dream color</span>
+                  <select id="dream-color" class="select-input">
+                    <option value="Deep blue">Deep blue</option>
+                    <option value="Pale yellow">Pale yellow</option>
+                    <option value="Forest green">Forest green</option>
+                    <option value="Red">Red</option>
+                    <option value="Grey fog">Grey fog</option>
+                  </select>
+                </label>
+                <label>
+                  <span class="field-label">Body state</span>
+                  <select id="body-state" class="select-input">
+                    <option value="Chest tightness">Chest tightness</option>
+                    <option value="Light body">Light body</option>
+                    <option value="Heavy limbs">Heavy limbs</option>
+                    <option value="Warm hands">Warm hands</option>
+                    <option value="No body memory">No body memory</option>
+                  </select>
+                </label>
+              </div>
+
+              <div class="explain-grid">
+                <article class="meaning-card">
+                  <strong id="color-title">Deep blue</strong>
+                  <p id="color-help"></p>
+                </article>
+                <article class="meaning-card">
+                  <strong id="body-title">Chest tightness</strong>
+                  <p id="body-help"></p>
+                </article>
+              </div>
+
+              <div class="field-split">
+                <label>
+                  <span class="field-label">Recall clarity <span id="clarity-value">6</span>/10</span>
+                  <input id="clarity" class="range-input" type="range" min="1" max="10" value="6" />
+                </label>
+                <label>
+                  <span class="field-label">Emotional intensity <span id="intensity-value">7</span>/10</span>
+                  <input id="dream-intensity" class="range-input" type="range" min="1" max="10" value="7" />
+                </label>
+              </div>
+
+              <div class="field-group">
+                <span class="field-label">Symbols noticed</span>
+                <div class="tag-grid" role="group" aria-label="Dream symbols">
+                  <button class="tag active" type="button" data-symbol="Door">Door</button>
+                  <button class="tag" type="button" data-symbol="Water">Water</button>
+                  <button class="tag" type="button" data-symbol="Crowd">Crowd</button>
+                  <button class="tag active" type="button" data-symbol="Childhood">Childhood</button>
+                  <button class="tag" type="button" data-symbol="Elevator">Elevator</button>
+                  <button class="tag" type="button" data-symbol="Voice">Voice</button>
+                </div>
+              </div>
+
+              <button type="button" class="btn btn-primary btn-block" id="save-dream">
+                Analyze latest awakening
+              </button>
+            </section>
+
+            <section class="result-panel" aria-labelledby="result-title">
+              <div class="panel-head">
+                <div>
+                  <span class="panel-label">Live output</span>
+                  <h3 id="result-title">AI interpretation preview</h3>
+                </div>
+                <span class="status-pill" id="record-status">Waiting</span>
+              </div>
+
+              <div class="analysis-card primary-analysis" aria-live="polite">
+                <span class="analysis-tag">Latest awakening</span>
+                <h4 id="analysis-title">No new dream saved yet</h4>
+                <p id="analysis-copy">
+                  Fill the moment, choose the feeling, and DreamScript will compare it with the dummy
+                  12-week history.
+                </p>
+                <div class="analysis-meta">
+                  <span id="analysis-mood">Feeling: Uneasy</span>
+                  <span id="analysis-color">Color: Deep blue</span>
+                  <span id="analysis-body">Body: Chest tightness</span>
+                </div>
+              </div>
+
+              <div class="live-metrics" aria-label="Live analysis calculations">
+                <article class="metric-card">
+                  <span>Recall quality</span>
+                  <strong id="metric-recall">62%</strong>
+                  <div class="metric-track"><i id="metric-recall-bar"></i></div>
+                </article>
+                <article class="metric-card">
+                  <span>Pattern match</span>
+                  <strong id="metric-pattern">68%</strong>
+                  <div class="metric-track"><i id="metric-pattern-bar"></i></div>
+                </article>
+                <article class="metric-card">
+                  <span>Care signal</span>
+                  <strong id="metric-care">Medium</strong>
+                  <div class="metric-track"><i id="metric-care-bar"></i></div>
+                </article>
+                <article class="metric-card">
+                  <span>Continuity delta</span>
+                  <strong id="metric-delta">+14%</strong>
+                  <div class="metric-track"><i id="metric-delta-bar"></i></div>
+                </article>
+              </div>
+
+              <div class="continuity-card">
+                <div>
+                  <span class="panel-label">Exclusive feature</span>
+                  <h3>Continuity Fingerprint</h3>
+                  <p>
+                    This is the part a normal AI chat cannot maintain: a structured graph linking
+                    dream symbols, wake context, emotional drift, and workshop outcomes over time.
+                  </p>
+                </div>
+                <div class="fingerprint-map" aria-label="Continuity fingerprint graph">
+                  <span class="node core">Self</span>
+                  <span class="node n1">Doors</span>
+                  <span class="node n2">Water</span>
+                  <span class="node n3">Agency</span>
+                  <span class="node n4">Sunday</span>
+                  <span class="line l1"></span>
+                  <span class="line l2"></span>
+                  <span class="line l3"></span>
+                  <span class="line l4"></span>
+                </div>
+              </div>
+
+              <div class="warning-list">
+                <article class="warning-item">
+                  <span class="warning-dot medium"></span>
+                  <div>
+                    <strong>Pattern watch</strong>
+                    <p id="risk-copy">Locked or narrow spaces rose 21% in the last month.</p>
+                  </div>
+                </article>
+                <article class="warning-item">
+                  <span class="warning-dot calm"></span>
+                  <div>
+                    <strong>Protective signal</strong>
+                    <p id="protect-copy">Water imagery is increasingly followed by calmer endings.</p>
+                  </div>
+                </article>
+              </div>
+            </section>
+          </div>
+
+          <div class="analytics-grid">
+            <section class="insight-panel" aria-labelledby="insight-title">
+              <div class="panel-head">
+                <div>
+                  <span class="panel-label">Dummy history</span>
+                  <h3 id="insight-title">12-week subconscious dashboard</h3>
+                </div>
+                <span class="status-pill">Non-clinical insight</span>
+              </div>
+
+              <div class="chart-card">
+                <div class="chart-head">
+                  <span>Emotion intensity by week</span>
+                  <strong>Last 8 records</strong>
+                </div>
+                <div class="bar-chart" aria-label="Emotion intensity bar chart">
+                  <span style="--value: 42%"></span>
+                  <span style="--value: 58%"></span>
+                  <span style="--value: 36%"></span>
+                  <span style="--value: 72%"></span>
+                  <span style="--value: 64%"></span>
+                  <span style="--value: 48%"></span>
+                  <span style="--value: 82%"></span>
+                  <span style="--value: 68%"></span>
+                </div>
+              </div>
+
+              <div class="trend-grid">
+                <article>
+                  <span>Dominant theme</span>
+                  <strong>Control vs. surrender</strong>
+                </article>
+                <article>
+                  <span>Rising emotion</span>
+                  <strong>Curiosity</strong>
+                </article>
+                <article>
+                  <span>Recovery motif</span>
+                  <strong>Open water</strong>
+                </article>
+              </div>
+            </section>
+
+            <section class="insight-panel" aria-labelledby="table-title">
+              <div class="panel-head">
+                <div>
+                  <span class="panel-label">Records</span>
+                  <h3 id="table-title">Recent dream table</h3>
+                </div>
+              </div>
+              <div class="table-wrap">
+                <table>
+                  <thead>
+                    <tr>
+                      <th>Date</th>
+                      <th>Symbol</th>
+                      <th>Feeling</th>
+                      <th>Signal</th>
+                    </tr>
+                  </thead>
+                  <tbody id="dream-table">
+                    <tr>
+                      <td>Today</td>
+                      <td>Waiting for latest awakening</td>
+                      <td>-</td>
+                      <td>Open</td>
+                    </tr>
+                    <tr>
+                      <td>Yesterday</td>
+                      <td>Locked door</td>
+                      <td>Powerless</td>
+                      <td>Watch</td>
+                    </tr>
+                    <tr>
+                      <td>3 days ago</td>
+                      <td>Blue hallway</td>
+                      <td>Uneasy</td>
+                      <td>Repeat</td>
+                    </tr>
+                    <tr>
+                      <td>1 week ago</td>
+                      <td>Open sea</td>
+                      <td>Tender</td>
+                      <td>Protective</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </section>
+          </div>
+
+          <div class="demo-lower-grid">
+            <section class="workshop-panel" aria-labelledby="workshop-title">
+              <div class="panel-head">
+                <div>
+                  <span class="panel-label">Guided work</span>
+                  <h3 id="workshop-title">Recommended workshops</h3>
+                </div>
+              </div>
+              <div class="workshop-grid">
+                <article class="workshop-card">
+                  <span class="duration">30 min</span>
+                  <h4>Paint the emotional color</h4>
+                  <p>Turn the selected color into an abstract image while following reflective prompts.</p>
+                </article>
+                <article class="workshop-card">
+                  <span class="duration">45 min</span>
+                  <h4>Dialogue with the symbol</h4>
+                  <p>Ask the recurring object three questions and map the answers by emotional tone.</p>
+                </article>
+                <article class="workshop-card">
+                  <span class="duration">2 hr</span>
+                  <h4>Personal symbol atlas</h4>
+                  <p>Build a visual board of repeated motifs and mark which ones change after exercises.</p>
+                </article>
+              </div>
+            </section>
+
+            <section class="expert-panel" aria-labelledby="expert-title">
+              <span class="panel-label">Expert contact</span>
+              <h3 id="expert-title">Send a controlled summary</h3>
+              <p>
+                Share only selected insights. The user can start anonymously or with profile identity.
+              </p>
+              <div class="contact-options" role="group" aria-label="Contact identity mode">
+                <button class="contact-choice active" type="button">Anonymous</button>
+                <button class="contact-choice" type="button">With profile</button>
+              </div>
+              <label class="field-group">
+                <span class="field-label">Message to specialist</span>
+                <textarea
+                  class="demo-textarea compact"
+                  rows="3"
+                  placeholder="I noticed a recurring locked-door theme and want help understanding it."
+                ></textarea>
+              </label>
+              <button type="button" class="btn btn-secondary btn-block" id="expert-button">
+                Prepare expert packet
+              </button>
+              <p class="packet-note" id="packet-note">No packet prepared yet.</p>
+            </section>
           </div>
         </div>
       </section>
@@ -260,50 +551,43 @@
         <div class="container">
           <h2 class="section-title centered">Pricing</h2>
           <p class="section-lead centered">
-            Start free and upgrade when you want deeper insights and more storage.
+            A simple model for a presentation-ready product.
           </p>
           <div class="pricing-grid">
             <article class="price-card">
               <h3 class="price-name">Free</h3>
-              <p class="price-amount">
-                <span class="price-currency">$</span>0<span class="price-period">/month</span>
-              </p>
-              <p class="price-desc">Basic access to record your dreams</p>
+              <p class="price-amount">$0<span class="price-period">/mo</span></p>
+              <p class="price-desc">For first-time dream tracking.</p>
               <ul class="price-features">
-                <li>Voice or text dream recording</li>
-                <li>Limited dream history</li>
-                <li>Basic AI analysis</li>
+                <li>5 dream records per week</li>
+                <li>Basic AI summary</li>
+                <li>14-day history</li>
               </ul>
-              <a class="btn btn-secondary btn-block" href="#">Start for free</a>
+              <a class="btn btn-secondary btn-block" href="#live-demo">Start</a>
             </article>
             <article class="price-card price-card-featured">
-              <span class="price-badge">Popular</span>
-              <h3 class="price-name">Premium</h3>
-              <p class="price-amount">
-                <span class="price-currency">$</span>4.99<span class="price-period">/month</span>
-              </p>
-              <p class="price-desc">Unlock deeper insights and unlimited storage</p>
+              <span class="price-badge">Best demo</span>
+              <h3 class="price-name">Insight</h3>
+              <p class="price-amount">$9<span class="price-period">/mo</span></p>
+              <p class="price-desc">For structured long-term self-knowledge.</p>
               <ul class="price-features">
-                <li>Unlimited dream storage</li>
-                <li>Advanced AI dream analysis</li>
-                <li>Personalized insights</li>
-                <li>Pattern tracking over time</li>
+                <li>Unlimited dream history</li>
+                <li>Continuity Fingerprint</li>
+                <li>Workshops and drift tracking</li>
+                <li>Anonymous expert packet</li>
               </ul>
-              <a class="btn btn-primary btn-block" href="#">Upgrade now</a>
+              <a class="btn btn-primary btn-block" href="#live-demo">Open demo</a>
             </article>
             <article class="price-card">
-              <h3 class="price-name">Pro</h3>
-              <p class="price-amount">
-                <span class="price-currency">$</span>9.99<span class="price-period">/month</span>
-              </p>
-              <p class="price-desc">For users who want full experience</p>
+              <h3 class="price-name">Care</h3>
+              <p class="price-amount">$19<span class="price-period">/mo</span></p>
+              <p class="price-desc">For users who want guided support.</p>
               <ul class="price-features">
-                <li>Everything in Premium</li>
-                <li>Voice-to-text transcription</li>
-                <li>Detailed psychological insights</li>
-                <li>Priority features</li>
+                <li>Everything in Insight</li>
+                <li>Specialist handoff</li>
+                <li>Shareable pattern report</li>
               </ul>
-              <a class="btn btn-secondary btn-block" href="#">Go Pro</a>
+              <a class="btn btn-secondary btn-block" href="#live-demo">View plan</a>
             </article>
           </div>
         </div>
@@ -313,113 +597,259 @@
     <footer class="site-footer">
       <div class="container footer-grid">
         <div>
-          <a class="logo footer-logo" href="#">DreamScript AI</a>
-          <p class="footer-tagline">Ideas to scripts—clear, calm, and on brand.</p>
+          <a class="logo footer-logo" href="#top">
+            <span class="logo-mark" aria-hidden="true"></span>
+            DreamScript AI
+          </a>
+          <p class="footer-tagline">Dream capture, continuity tracking, and safer self-reflection.</p>
         </div>
         <div class="footer-links">
           <div>
             <span class="footer-heading">Product</span>
             <a href="#features">Features</a>
-            <a href="#demo">Demo</a>
+            <a href="#live-demo">Demo</a>
             <a href="#pricing">Pricing</a>
           </div>
           <div>
-            <span class="footer-heading">Company</span>
-            <a href="#">About</a>
-            <a href="#">Careers</a>
+            <span class="footer-heading">Trust</span>
+            <a href="#live-demo">Anonymous handoff</a>
+            <a href="#live-demo">Non-clinical alerts</a>
           </div>
           <div>
-            <span class="footer-heading">Legal</span>
-            <a href="#">Privacy</a>
-            <a href="#">Terms</a>
+            <span class="footer-heading">Demo</span>
+            <a href="#problem">Problem</a>
+            <a href="#solution">Solution</a>
           </div>
         </div>
       </div>
       <div class="container footer-bottom">
-        <p>© 2026 DreamScript AI. All rights reserved.</p>
+        <p>© 2026 DreamScript AI. Demo interface for an educational presentation.</p>
       </div>
     </footer>
+
     <script>
       (function () {
-        var btn = document.getElementById("demo-analyze");
-        var input = document.getElementById("dream-input");
-        var result = document.getElementById("demo-result");
-        var errEl = document.getElementById("demo-result-error");
-        var successEl = document.getElementById("demo-result-success");
-        var elSummary = document.getElementById("demo-summary");
-        var elEmotion = document.getElementById("demo-emotion");
-        var elMeaning = document.getElementById("demo-meaning");
-        var elSuggestion = document.getElementById("demo-suggestion");
-
-        if (
-          !btn ||
-          !input ||
-          !result ||
-          !errEl ||
-          !successEl ||
-          !elSummary ||
-          !elEmotion ||
-          !elMeaning ||
-          !elSuggestion
-        ) {
-          return;
-        }
-
-        var analysisSample = {
-          summary: "This dream may reflect your current emotions and inner thoughts.",
-          emotion: "Anxiety / Curiosity / Freedom",
-          meaning:
-            "The dream may be related to stress, uncertainty, or a desire for change.",
-          suggestion:
-            "Try writing down your thoughts before sleep and track recurring dream themes.",
+        var meanings = {
+          mood: {
+            Uneasy: "Use this when the dream left tension, alertness, or a sense that something was unresolved.",
+            Curious: "Use this when the dream felt strange but inviting, like your mind wanted to explore something.",
+            Tender: "Use this when the dream carried softness, care, grief, nostalgia, or emotional closeness.",
+            Powerless: "Use this when you could not move, speak, choose, escape, or affect what happened."
+          },
+          color: {
+            "Deep blue": "Often selected for depth, silence, distance, memory, water, night, or emotions that feel calm and heavy at the same time.",
+            "Pale yellow": "Often selected for fragile hope, early morning light, uncertainty, or a memory that feels unfinished.",
+            "Forest green": "Often selected for growth, safety, nature, repair, or returning to something organic and grounded.",
+            Red: "Often selected for urgency, heat, conflict, desire, danger, or a dream that still feels physically charged.",
+            "Grey fog": "Often selected when the dream feels unclear, emotionally muted, hidden, or difficult to access."
+          },
+          body: {
+            "Chest tightness": "A useful marker for pressure, restraint, fear, grief, or something unsaid.",
+            "Light body": "Can suggest relief, escape, freedom, distance from stress, or a dissociated floating feeling.",
+            "Heavy limbs": "Can point to fatigue, helplessness, sleep inertia, or a dream where action felt blocked.",
+            "Warm hands": "Often linked with care, repair, contact, creativity, or wanting to hold onto something.",
+            "No body memory": "Choose this when the dream was visual or narrative, but no physical trace remains."
+          }
         };
 
-        function showResult() {
-          result.hidden = false;
+        var state = {
+          mood: "Uneasy",
+          color: "Deep blue",
+          body: "Chest tightness",
+          symbols: ["Door", "Childhood"]
+        };
+
+        var moodButtons = document.querySelectorAll(".choice[data-type='mood']");
+        var contactButtons = document.querySelectorAll(".contact-choice");
+        var symbolButtons = document.querySelectorAll(".tag");
+        var saveButton = document.getElementById("save-dream");
+        var sampleButton = document.getElementById("sample-fill");
+        var expertButton = document.getElementById("expert-button");
+        var momentInput = document.getElementById("dream-moment");
+        var extraInput = document.getElementById("dream-extra");
+        var colorInput = document.getElementById("dream-color");
+        var bodyInput = document.getElementById("body-state");
+        var clarityInput = document.getElementById("clarity");
+        var intensityInput = document.getElementById("dream-intensity");
+        var clarityValue = document.getElementById("clarity-value");
+        var intensityValue = document.getElementById("intensity-value");
+        var moodHelp = document.getElementById("mood-help");
+        var colorTitle = document.getElementById("color-title");
+        var colorHelp = document.getElementById("color-help");
+        var bodyTitle = document.getElementById("body-title");
+        var bodyHelp = document.getElementById("body-help");
+        var analysisTitle = document.getElementById("analysis-title");
+        var analysisCopy = document.getElementById("analysis-copy");
+        var analysisMood = document.getElementById("analysis-mood");
+        var analysisColor = document.getElementById("analysis-color");
+        var analysisBody = document.getElementById("analysis-body");
+        var recordStatus = document.getElementById("record-status");
+        var dreamTable = document.getElementById("dream-table");
+        var timer = document.getElementById("dream-timer");
+        var packetNote = document.getElementById("packet-note");
+        var sideDrift = document.getElementById("side-drift");
+        var metricRecall = document.getElementById("metric-recall");
+        var metricPattern = document.getElementById("metric-pattern");
+        var metricCare = document.getElementById("metric-care");
+        var metricDelta = document.getElementById("metric-delta");
+        var metricRecallBar = document.getElementById("metric-recall-bar");
+        var metricPatternBar = document.getElementById("metric-pattern-bar");
+        var metricCareBar = document.getElementById("metric-care-bar");
+        var metricDeltaBar = document.getElementById("metric-delta-bar");
+
+        function setActive(buttons, selected) {
+          buttons.forEach(function (button) {
+            button.classList.toggle("active", button === selected);
+          });
         }
 
-        function scrollToResult() {
-          if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
-            result.scrollIntoView({ behavior: "smooth", block: "nearest" });
-          }
+        function updateMeanings() {
+          moodHelp.textContent = meanings.mood[state.mood];
+          colorTitle.textContent = state.color;
+          colorHelp.textContent = meanings.color[state.color];
+          bodyTitle.textContent = state.body;
+          bodyHelp.textContent = meanings.body[state.body];
+          analysisMood.textContent = "Feeling: " + state.mood;
+          analysisColor.textContent = "Color: " + state.color;
+          analysisBody.textContent = "Body: " + state.body;
+          clarityValue.textContent = clarityInput.value;
+          intensityValue.textContent = intensityInput.value;
+          updateLiveCalculations();
         }
 
-        btn.addEventListener("click", function () {
-          var text = (input.value || "").trim();
+        function setBar(element, value) {
+          element.style.width = Math.max(6, Math.min(100, value)) + "%";
+        }
 
-          if (!text) {
-            errEl.hidden = false;
-            successEl.hidden = true;
-            showResult();
-            scrollToResult();
-            input.focus();
+        function updateLiveCalculations() {
+          var momentLength = momentInput.value.trim().length;
+          var extraLength = extraInput.value.trim().length;
+          var clarity = Number(clarityInput.value);
+          var intensity = Number(intensityInput.value);
+          var symbolWeight = state.symbols.length * 6;
+          var hasCoreCluster = state.symbols.indexOf("Door") > -1 && state.symbols.indexOf("Childhood") > -1;
+
+          var recallScore = Math.min(98, Math.round(clarity * 7 + Math.min(momentLength / 4, 18) + Math.min(extraLength / 10, 8)));
+          var patternScore = Math.min(96, Math.round(42 + symbolWeight + (hasCoreCluster ? 18 : 0) + (state.color === "Deep blue" ? 8 : 0)));
+          var careScore = Math.min(
+            100,
+            Math.round(intensity * 7 + (state.mood === "Powerless" ? 20 : 0) + (state.mood === "Uneasy" ? 12 : 0) + (state.body === "Chest tightness" ? 10 : 0))
+          );
+          var deltaScore = Math.min(92, Math.round(38 + clarity * 4 + (state.mood === "Curious" ? 18 : 0) + (state.mood === "Tender" ? 14 : 0)));
+
+          metricRecall.textContent = recallScore + "%";
+          metricPattern.textContent = patternScore + "%";
+          metricCare.textContent = careScore >= 76 ? "High" : careScore >= 52 ? "Medium" : "Low";
+          metricDelta.textContent = "+" + Math.round(deltaScore / 4) + "%";
+
+          setBar(metricRecallBar, recallScore);
+          setBar(metricPatternBar, patternScore);
+          setBar(metricCareBar, careScore);
+          setBar(metricDeltaBar, deltaScore);
+        }
+
+        moodButtons.forEach(function (button) {
+          button.addEventListener("click", function () {
+            state.mood = button.dataset.value;
+            setActive(moodButtons, button);
+            updateMeanings();
+          });
+        });
+
+        contactButtons.forEach(function (button) {
+          button.addEventListener("click", function () {
+            setActive(contactButtons, button);
+          });
+        });
+
+        symbolButtons.forEach(function (button) {
+          button.addEventListener("click", function () {
+            var symbol = button.dataset.symbol;
+            button.classList.toggle("active");
+            if (button.classList.contains("active")) {
+              if (state.symbols.indexOf(symbol) === -1) state.symbols.push(symbol);
+            } else {
+              state.symbols = state.symbols.filter(function (item) { return item !== symbol; });
+            }
+          });
+        });
+
+        colorInput.addEventListener("change", function () {
+          state.color = colorInput.value;
+          updateMeanings();
+        });
+
+        bodyInput.addEventListener("change", function () {
+          state.body = bodyInput.value;
+          updateMeanings();
+        });
+
+        clarityInput.addEventListener("input", updateMeanings);
+        intensityInput.addEventListener("input", updateMeanings);
+        momentInput.addEventListener("input", updateLiveCalculations);
+        extraInput.addEventListener("input", updateLiveCalculations);
+
+        sampleButton.addEventListener("click", function () {
+          momentInput.value = "I opened a deep blue door and heard my childhood kitchen behind it.";
+          extraInput.value = "I woke up calm, but my chest felt tight. I remember water on the floor.";
+          colorInput.value = "Deep blue";
+          bodyInput.value = "Chest tightness";
+          clarityInput.value = 8;
+          intensityInput.value = 7;
+          state.color = "Deep blue";
+          state.body = "Chest tightness";
+          updateMeanings();
+        });
+
+        saveButton.addEventListener("click", function () {
+          var moment = momentInput.value.trim();
+          var extra = extraInput.value.trim();
+          var clarity = Number(clarityInput.value);
+          var intensity = Number(intensityInput.value);
+          var primarySymbol = state.symbols[0] || "Unmarked";
+
+          if (!moment && !extra) {
+            analysisTitle.textContent = "Waiting for one fresh memory";
+            analysisCopy.textContent = "Add one unforgettable moment or one body detail before saving the latest awakening.";
+            recordStatus.textContent = "Needs input";
+            recordStatus.classList.add("status-warn");
             return;
           }
 
-          errEl.hidden = true;
-          successEl.hidden = true;
-          btn.disabled = true;
-          btn.setAttribute("aria-busy", "true");
-          btn.classList.add("demo-analyze-btn--loading");
+          var drift = state.mood === "Curious" || state.mood === "Tender" ? "+18% toward agency" : "+9% agency, watch pressure";
+          sideDrift.textContent = drift;
+          recordStatus.textContent = "Saved #85";
+          recordStatus.classList.remove("status-warn");
+          recordStatus.classList.add("status-ok");
+          analysisTitle.textContent = primarySymbol + " connects to a recurring threshold pattern";
+          analysisCopy.textContent =
+            "Compared with 84 dummy records, this awakening matches the door-water-childhood cluster. Clarity " +
+            clarity +
+            "/10 and intensity " +
+            intensity +
+            "/10 make it strong enough to enter the Continuity Fingerprint.";
 
-          var delayMs = window.matchMedia("(prefers-reduced-motion: reduce)").matches
-            ? 0
-            : 500;
-
-          window.setTimeout(function () {
-            elSummary.textContent = analysisSample.summary;
-            elEmotion.textContent = analysisSample.emotion;
-            elMeaning.textContent = analysisSample.meaning;
-            elSuggestion.textContent = analysisSample.suggestion;
-            successEl.hidden = false;
-            errEl.hidden = true;
-            showResult();
-            btn.disabled = false;
-            btn.removeAttribute("aria-busy");
-            btn.classList.remove("demo-analyze-btn--loading");
-            scrollToResult();
-          }, delayMs);
+          dreamTable.rows[0].cells[0].textContent = "Today";
+          dreamTable.rows[0].cells[1].textContent = state.symbols.join(", ") || "Unmarked";
+          dreamTable.rows[0].cells[2].textContent = state.mood;
+          dreamTable.rows[0].cells[3].textContent = intensity >= 8 ? "Watch" : "Mapped";
         });
+
+        expertButton.addEventListener("click", function () {
+          packetNote.textContent = "Expert packet prepared: 12-week pattern summary, latest awakening, and user-selected notes only.";
+        });
+
+        if (timer) {
+          var remaining = 90;
+          window.setInterval(function () {
+            remaining = remaining > 0 ? remaining - 1 : 90;
+            var minutes = String(Math.floor(remaining / 60)).padStart(2, "0");
+            var seconds = String(remaining % 60).padStart(2, "0");
+            timer.textContent = minutes + ":" + seconds;
+          }, 1000);
+        }
+
+        updateMeanings();
       })();
     </script>
   </body>
